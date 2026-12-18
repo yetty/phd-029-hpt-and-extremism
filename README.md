@@ -127,5 +127,6 @@ Students
 - 2026-10-30 article number e114; Zotero item
   `Kaleta2026Cross-Cultural`, PDF in vault `L/`, `R/` note written
   from the published text
-- 2026-12-18 article number e114 (Crossref) in hub and Zotero; PsyArXiv
-  and Zenodo still lack the PCJ DOI (root `TASKS.md`)
+- 2026-12-18 article number e114 (Crossref) in hub and Zotero; PCJ DOI
+  added to Zenodo 23494026 (isSupplementTo) and PsyArXiv hxngm (journal
+  article DOI); ORCID still open (root `TASKS.md`)
