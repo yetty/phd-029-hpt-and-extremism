@@ -20,9 +20,8 @@ Students
 - Former OSF project (provenance only): https://doi.org/10.17605/OSF.IO/YNG37
 - Article: Kaleta, J. (2026). Cross-Cultural Validation and Ideological
   Fairness of a Historical Perspective Taking Instrument: Evidence from
-  Czech Secondary Students. Peer Community Journal, 6.
-  https://doi.org/10.24072/pcjournal.831 (CC BY 4.0; article number still
-  "XX" on 2026-10-27)
+  Czech Secondary Students. Peer Community Journal, 6, e114.
+  https://doi.org/10.24072/pcjournal.831 (CC BY 4.0)
 - Preprint: https://doi.org/10.31234/osf.io/hxngm_v3
 - PCI recommendation: Hopwood, C. (2026). Recommendation of a Czech
   translation of an historical perspective taking instrument. Peer
@@ -128,3 +127,5 @@ Students
 - 2026-10-30 article number e114; Zotero item
   `Kaleta2026Cross-Cultural`, PDF in vault `L/`, `R/` note written
   from the published text
+- 2026-12-18 article number e114 (Crossref) in hub and Zotero; PsyArXiv
+  and Zenodo still lack the PCJ DOI (root `TASKS.md`)
